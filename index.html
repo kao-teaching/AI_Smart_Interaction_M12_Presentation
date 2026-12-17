@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI SMART INTERACTION</title>
+<meta name="description" content="When AI Sees, Devices Respond. สอบกลางภาคภาคปฏิบัติ AI Vision และอุปกรณ์อิเล็กทรอนิกส์ผ่าน Floaino">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="stage">
+
+<!-- 1 -->
+<section class="slide" id="cover" data-title="หน้าปก" data-note="วันนี้เราจะไม่ได้เพียงแค่เขียนโปรแกรมเพื่อสั่งให้หลอดไฟติดหรือมอเตอร์หมุน แต่เราจะลองสร้างระบบที่สามารถมองเห็น วิเคราะห์ และตัดสินใจตอบสนองต่อสิ่งที่เกิดขึ้นจริงได้ โดยใช้ AI เป็นส่วนหนึ่งของระบบควบคุม">
+ <div class="stagger" data-a style="flex:1">
+  <p><span class="tag">MIDTERM PRACTICAL EXAM</span></p>
+  <h1>AI SMART <span>INTERACTION</span></h1>
+  <h3 style="font-size:30px;margin:12px 0">When AI Sees, Devices Respond.<br>เมื่อ AI มองเห็น โลกก็เริ่มทำงาน</h3>
+  <p>ออกแบบระบบอัจฉริยะด้วย AI Vision และอุปกรณ์อิเล็กทรอนิกส์ผ่าน Floaino</p>
+  <p style="margin:14px 0 22px;color:var(--mid);font-weight:600">รายวิชาปัญญาประดิษฐ์เชิงกายภาพ · ชั้นมัธยมศึกษาปีที่ 1 ห้องเรียน STEMxAI</p>
+  <p><button class="btn primary" data-go="next">เริ่มภารกิจ →</button></p>
+ </div>
+ <div class="view scan" data-a>
+  <svg viewBox="0 0 400 440" width="440" role="img" aria-label="กล้อง AI ตรวจจับท่าทางคน">
+   <g transform="translate(160 14)"><rect width="80" height="44" rx="10" fill="#f7efe2"/><circle cx="40" cy="22" r="14" fill="#2f1d12" stroke="#e8751a" stroke-width="5"/></g>
+   <path d="M200 60 60 400M200 60 340 400" stroke="#e8751a" stroke-dasharray="4 10" stroke-width="2" opacity=".6"/>
+   <circle class="sk" cx="200" cy="140" r="36"/><rect class="box" x="152" y="92" width="96" height="96" rx="8"/>
+   <path class="sk" d="M200 178V290M200 205 138 236 112 180M200 205 262 244 300 298M200 290 166 345 160 402M200 290 236 345 246 402"/>
+   <g class="dot"><circle cx="200" cy="205" r="8"/><circle cx="138" cy="236" r="8"/><circle cx="112" cy="180" r="8"/><circle cx="262" cy="244" r="8"/><circle cx="300" cy="298" r="8"/><circle cx="200" cy="290" r="8"/><circle cx="166" cy="345" r="8"/><circle cx="236" cy="345" r="8"/></g>
+   <g transform="translate(34 370)"><circle cx="14" cy="12" r="14" fill="#2e9e5b"/><path d="M14 24v24M6 30v18M22 30v18" stroke="#ccc" stroke-width="3"/></g>
+   <g transform="translate(316 372)"><rect width="56" height="34" rx="5" fill="#80604a"/><circle cx="18" cy="0" r="9" fill="#f7efe2"/><path d="M18 0h36" stroke="#f7efe2" stroke-width="7" stroke-linecap="round"/></g>
+  </svg>
+ </div>
+</section>
+
+<!-- 2 -->
+<section class="slide" data-title="ถ้าอุปกรณ์มองเห็นเราได้?" data-note="ยกตัวอย่างระบบเปิดประตูอัตโนมัติ ระบบควบคุมอุปกรณ์ด้วยท่าทางมือ หรือระบบตรวจสอบท่าทางการออกกำลังกาย เพื่อให้นักเรียนเห็นว่า AI สามารถเป็นส่วนหนึ่งของระบบควบคุมอุปกรณ์ได้">
+ <header><div class="kicker">WHAT IF DEVICES COULD SEE YOU?</div><h2>ถ้าอุปกรณ์สามารถ<em>มองเห็นเรา</em>ได้?</h2></header>
+ <div class="grid c3 fill stagger" data-a>
+  <button class="card" data-reveal><div class="view scan" style="height:230px"><svg viewBox="0 0 200 180" width="220"><circle class="sk" cx="100" cy="90" r="52"/><path class="sk" d="M80 80h2M118 80h2M80 112q20 16 40 0"/><rect class="box" x="34" y="24" width="132" height="132"/></svg></div>
+   <h3>FACE · ตรวจจับใบหน้า</h3><p>ถ้าอุปกรณ์ตรวจจับใบหน้าของเราได้ จะนำไปทำอะไร?</p><p class="answer">เช่น ประตูอัตโนมัติ ระบบต้อนรับหน้าห้อง</p></button>
+  <button class="card" data-reveal><div class="view scan" style="height:230px"><svg viewBox="0 0 300 160" width="310">
+   <g class="sk"><path d="M20 90V50M34 86V30M48 86V28M62 90V40M20 90q0 40 25 40t25-35l14-22"/><path d="M125 80q0-20 12-18t12 4q8-8 14 0 10-6 13 6v30q0 26-26 26t-25-30z"/><path d="M230 80V42q14-14 16 6l-4 28h30q10 2 6 14l-8 30q-4 8-14 8h-26zM216 80v48"/></g>
+   <g text-anchor="middle" font-size="16" style="color:#ffb060"><text x="48" y="152">Open Palm</text><text x="150" y="152">Fist</text><text x="248" y="152">Thumbs Up</text></g></svg></div>
+   <h3>HAND · ตรวจจับท่าทางมือ</h3><p>ถ้าใช้มือแทนสวิตช์ไฟ เราจะควบคุมอุปกรณ์ได้อย่างไร?</p><p class="answer">เช่น กางมือเปิดไฟ กำมือปิดไฟ</p></button>
+  <button class="card" data-reveal><div class="view scan" style="height:230px"><svg viewBox="0 0 200 200" width="200"><path class="sk" d="M100 55v70M100 70 60 90 45 55M100 70l40 20 15-35M100 125l-25 35v30M100 125l25 35v30"/><circle class="sk" cx="100" cy="35" r="18"/><g class="dot"><circle cx="100" cy="70" r="6"/><circle cx="60" cy="90" r="6"/><circle cx="140" cy="90" r="6"/><circle cx="45" cy="55" r="6"/><circle cx="155" cy="55" r="6"/><circle cx="100" cy="125" r="6"/><circle cx="75" cy="160" r="6"/><circle cx="125" cy="160" r="6"/></g></svg></div>
+   <h3>POSE · ท่าทางร่างกาย</h3><p>ถ้ากล้องวิเคราะห์ท่าทางร่างกายได้ จะใช้ในชีวิตประจำวันอย่างไร?</p><p class="answer">เช่น ผู้ช่วยตรวจท่าออกกำลังกาย</p></button>
+ </div>
+ <p class="note">ลองคิดคำตอบของตัวเองก่อน แล้วกดที่การ์ดเพื่อดูตัวอย่าง</p>
+</section>
+
+<!-- 3 -->
+<section class="slide" data-title="จาก AI สู่การควบคุมอุปกรณ์">
+ <header><div class="kicker">FROM AI ANALYSIS TO REAL ACTION</div><h2>จาก AI สู่<em>การควบคุมอุปกรณ์</em></h2></header>
+ <div class="grid c4 pipe stagger" data-a id="pipe">
+  <div class="card"><div class="num">1</div><h3>INPUT<br>รับภาพจากกล้อง</h3><p>กล้องรับภาพจากสิ่งแวดล้อมหรือผู้ใช้งาน</p></div>
+  <div class="card"><div class="num">2</div><h3>AI ANALYSIS<br>วิเคราะห์ข้อมูล</h3><p>ส่งผลลัพธ์ เช่น จำนวนใบหน้า ตำแหน่งมือ พิกัดข้อต่อ</p></div>
+  <div class="card"><div class="num">3</div><h3>DECISION<br>ตรวจสอบเงื่อนไข</h3><p>โปรแกรมนำผลจาก AI มาเทียบกับเงื่อนไขที่กำหนด</p></div>
+  <div class="card"><div class="num">4</div><h3>OUTPUT<br>สั่งงานอุปกรณ์</h3><p>RGB LED, Servo, Speaker, Vibration Motor หรือ LED</p></div>
+ </div>
+ <div class="row"><button class="btn primary" id="runPipe">▶ จำลองการทำงาน</button><b class="big" style="font-size:30px">SEE → ANALYZE → DECIDE → ACT</b></div>
+ <p class="note" id="pipeMsg">ตัวอย่าง: พบ 1 ใบหน้า → ไฟเป็นสีเขียว และ Servo หมุนไปยังตำแหน่งที่กำหนด</p>
+ <p class="card dark"><em>ประโยคสำคัญ</em> · AI เป็นผู้วิเคราะห์ข้อมูล ส่วนโปรแกรมเป็นผู้กำหนดว่าจะตอบสนองอย่างไร</p>
+</section>
+
+<!-- 4 -->
+<section class="slide" data-title="AI วิเคราะห์อะไรได้บ้าง">
+ <header><div class="kicker">WHAT CAN AI SEE AND ANALYZE?</div><h2>รู้จักข้อมูลที่ <em>AI วิเคราะห์ได้</em></h2></header>
+ <div class="grid c3 fill stagger" data-a>
+  <div class="card"><div class="view scan" style="height:200px"><svg viewBox="0 0 200 180" width="190"><ellipse class="sk" cx="100" cy="95" rx="42" ry="52"/><rect class="box" x="45" y="30" width="110" height="130"/><text x="45" y="22" font-size="15" style="color:#7fe0a0">face 1</text></svg></div><h3>FACE DETECTION</h3><ul><li>ตรวจพบใบหน้าหรือไม่</li><li>จำนวนใบหน้าที่ตรวจพบ</li><li>ตำแหน่งใบหน้าในภาพ</li></ul></div>
+  <div class="card"><div class="view scan" style="height:200px"><svg viewBox="0 0 200 180" width="190"><path class="sk" d="M100 165 55 120 30 92M100 165 78 90 70 30M100 165 104 80 106 18M100 165l30-78 10-58M100 165l52-60 18-40"/><g class="dot"><circle cx="100" cy="165" r="6"/><circle cx="55" cy="120" r="6"/><circle cx="30" cy="92" r="6"/><circle cx="78" cy="90" r="6"/><circle cx="70" cy="30" r="6"/><circle cx="104" cy="80" r="6"/><circle cx="106" cy="18" r="6"/><circle cx="130" cy="87" r="6"/><circle cx="140" cy="29" r="6"/><circle cx="152" cy="105" r="6"/><circle cx="170" cy="65" r="6"/></g></svg></div><h3>HAND DETECTION</h3><ul><li>ตรวจพบมือหรือไม่</li><li>ตำแหน่งจุดสำคัญของนิ้วมือ (Hand Landmarks)</li><li>ท่าทางมือ หากระบบจำแนก Gesture ได้</li></ul></div>
+  <div class="card"><div class="view scan" style="height:200px"><svg viewBox="0 0 200 200" width="175"><path class="sk" d="M100 55v70M100 70 65 100 40 80M100 70l35 30 5 40M100 125l-25 35v30M100 125l25 35v30"/><circle class="sk" cx="100" cy="33" r="18"/><g class="dot"><circle cx="100" cy="70" r="6"/><circle cx="65" cy="100" r="6"/><circle cx="40" cy="80" r="6"/><circle cx="135" cy="100" r="6"/><circle cx="140" cy="140" r="6"/><circle cx="100" cy="125" r="6"/></g></svg></div><h3>POSE DETECTION</h3><ul><li>ตำแหน่งข้อต่อ (Body Landmarks)</li><li>ความสัมพันธ์ระหว่าง Landmark</li><li>มุมแขนหรือขาเมื่อคำนวณจากพิกัด</li></ul></div>
+ </div>
+ <p class="note">AI ไม่ได้ส่งคำสำเร็จรูปอย่าง “ยกมือ” หรือ “กางมือ” เสมอไป บางระบบส่งเป็นพิกัดหรือตัวเลข ซึ่งเราต้องประมวลผลต่อเอง</p>
+</section>
+
+<!-- 5 -->
+<section class="slide" data-title="อุปกรณ์ Output">
+ <header><div class="kicker">ELECTRONIC OUTPUT DEVICES</div><h2>อุปกรณ์ที่<em>ควบคุมได้</em> <span style="font-size:22px;color:var(--mid)">กดเพื่อลองให้ทำงาน</span></h2></header>
+ <div class="grid c5 stagger" data-a>
+  <button class="card try" data-try="rgb"><h3>RGB LED</h3><p>เปลี่ยนสีเพื่อแสดงสถานะ เขียว เหลือง แดง น้ำเงิน</p></button>
+  <button class="card try" data-try="servo"><h3>Servo Motor</h3><p>หมุนไปยังมุมที่กำหนด เช่น 0, 90, 180° ใช้จำลองการเปิดประตู</p></button>
+  <button class="card try" data-try="spk"><h3>Speaker / Buzzer</h3><p>ส่งเสียงแจ้งเตือนหรือเสียงตอบรับ</p></button>
+  <button class="card try" data-try="vib"><h3>Vibration Motor</h3><p>สั่นเพื่อแจ้งเตือนหรือแสดงการตอบสนอง</p></button>
+  <button class="card try" data-try="led"><h3>LED</h3><p>เปิด-ปิดเพื่อแสดงสถานะหรือแทนการทำงานของอุปกรณ์</p></button>
+ </div>
+ <div class="devices" id="d5" data-dev="rgb servo spk vib led" style="zoom:1.35"></div>
+ <p class="note">ไม่จำเป็นต้องใช้ทุกชนิด แต่ต้องเลือกให้เหมาะกับสถานการณ์และทำงานร่วมกับข้อมูล AI ได้ เช่น ทำท่าผิดให้สั่น (Vibration) แสดงระดับสถานะใช้สี (RGB LED)</p>
+</section>
+
+<!-- 6 -->
+<section class="slide" data-title="หลักการออกแบบเงื่อนไข" data-note="ให้นักเรียนลองตอบก่อนเฉลย เพื่อทบทวนการอ่านและลำดับการทำงานของเงื่อนไข">
+ <header><div class="kicker">THINK BEFORE YOU BUILD</div><h2>หลักการ<em>ออกแบบเงื่อนไข</em></h2></header>
+ <div class="grid c2 fill">
+  <div class="card">
+   <p><b>กล้องพบกี่ใบหน้า?</b></p>
+   <div class="row" id="c6" style="margin:10px 0 18px"><button class="btn" data-n="0">0</button><button class="btn" data-n="1">1</button><button class="btn" data-n="2">2</button><button class="btn" data-n="3">3</button></div>
+   <div class="code" id="code6"><div><em>If</em> ใบหน้า = 0 → RGB LED สีน้ำเงิน</div><div><em>Else If</em> ใบหน้า = 1 → RGB LED สีเขียว</div><div><em>Else</em> (2 ใบหน้าขึ้นไป) → RGB LED สีเหลือง</div></div>
+   <div class="devices" id="d6" data-dev="rgb" style="margin-top:16px"></div>
+  </div>
+  <div class="grid stagger" data-a>
+   <div class="card"><h3>If</h3><p>หากเงื่อนไขเป็นจริง ให้ทำงานตามคำสั่ง</p></div>
+   <div class="card"><h3>Else If</h3><p>หากไม่ตรงกับเงื่อนไขก่อนหน้า ให้ตรวจเงื่อนไขอื่น</p></div>
+   <div class="card"><h3>Else</h3><p>หากไม่ตรงกับเงื่อนไขใดเลย ให้ทำตามคำสั่งที่กำหนด</p></div>
+   <button class="card dark" data-reveal><b>คำถามชวนคิด:</b> ถ้า AI พบใบหน้า 2 ใบหน้า โปรแกรมจะทำเงื่อนไขใด?<span class="answer" style="color:#ffb060">เฉลย: เงื่อนไข Else → ไฟสีเหลือง</span></button>
+  </div>
+ </div>
+</section>
+
+<!-- 7 -->
+<section class="slide" data-title="ออกแบบด้วย Flowchart">
+ <header><div class="kicker">DESIGN YOUR SYSTEM BEFORE PROGRAMMING</div><h2>ออกแบบระบบด้วย <em>Flowchart</em></h2></header>
+ <div class="flow" id="flow"><div>1. เริ่มต้นระบบ</div><div>2. รับข้อมูลจากกล้อง</div><div>3. AI วิเคราะห์ข้อมูล</div><div>4. มีข้อมูลที่ต้องการหรือไม่?</div><div>5. เทียบข้อมูลกับเงื่อนไข</div><div>6. สั่งงานอุปกรณ์</div><div>7. กลับไปตรวจจับใหม่ ↺</div></div>
+ <div class="row"><button class="btn primary" id="runFlow">▶ เดินตามผังงาน</button><span>ขั้นที่ 7 วนกลับไปขั้นที่ 2</span></div>
+ <div class="grid c4 stagger" data-a><div class="card">ตรวจสอบว่าข้อมูลจาก AI ใช้งานได้หรือไม่</div><div class="card">กำหนดการทำงานของอุปกรณ์ในทุกเงื่อนไข</div><div class="card">ออกแบบให้ทำงานวนซ้ำ (Loop)</div><div class="card">คิดเรื่องการกลับสู่สถานะเริ่มต้น</div></div>
+ <button class="card dark" data-reveal><b>คำถามชวนคิด:</b> หาก AI ตรวจไม่พบข้อมูล จะปล่อยให้ทำงานด้วยข้อมูลเดิม หรือสั่งให้ระบบหยุดตอบสนอง?<span class="answer" style="color:#ffb060">ต้องจัดการข้อมูลที่ไม่พร้อมใช้งาน และไม่ใช้ผลตรวจจับเก่ามาตัดสินใจโดยไม่ตรวจสอบสถานะปัจจุบัน</span></button>
+</section>
+
+<!-- 8 -->
+<section class="slide" data-title="Mission 01: Smart Welcome">
+ <header><div class="kicker">MISSION 01 · FACE DETECTION · Can your device recognize visitors?</div><h2>SMART WELCOME <em>SYSTEM</em></h2></header>
+ <div class="mission">
+  <div>
+   <div class="view scan"><svg id="faces" viewBox="0 0 420 230" width="440"></svg></div>
+   <div class="row" id="c8"><b>คนหน้ากล้อง:</b><button class="btn sel" data-n="0">ไม่มี</button><button class="btn" data-n="1">1 คน</button><button class="btn" data-n="3">หลายคน</button></div>
+   <div class="devices" id="d8" data-dev="rgb servo spk"></div>
+  </div>
+  <div>
+   <p><b>สถานการณ์:</b> โรงเรียนต้องการระบบต้อนรับอัจฉริยะหน้าห้องเรียน เมื่อมีคนเดินเข้ามา กล้องตรวจจับใบหน้า แล้วตอบสนองด้วยไฟ สี เสียง และการเคลื่อนไหว</p>
+   <p><b>ภารกิจ:</b> ออกแบบระบบที่วิเคราะห์จำนวนใบหน้าและควบคุมอุปกรณ์ตามเงื่อนไข</p>
+   <table id="t8"><tr><td>ไม่พบใบหน้า</td><td><span class="sw" style="--c:var(--blue)"></span>RGB LED สีน้ำเงิน</td></tr><tr><td>พบ 1 ใบหน้า</td><td><span class="sw" style="--c:var(--green)"></span>RGB LED สีเขียว + Servo ทักทาย 90°</td></tr><tr><td>พบ 2 ใบหน้าขึ้นไป</td><td><span class="sw" style="--c:var(--yellow)"></span>RGB LED สีเหลือง + เสียงต้อนรับกลุ่ม</td></tr></table>
+   <div class="card"><b>คำถามชวนคิด</b><ul><li>จะใช้ข้อมูลจำนวนใบหน้าอย่างไร?</li><li>ถ้าเข้ามาพร้อมกันหลายคน ระบบควรทำอย่างไร?</li><li>เมื่อไม่มีใบหน้าแล้ว จะกลับสู่สถานะเดิมได้อย่างไร?</li></ul></div>
+   <p class="note">ต้องสาธิต: ตรวจจับใบหน้าจริง · RGB LED เปลี่ยนสถานะ · Servo หรือ Speaker ตอบสนอง (ไม่ต้องระบุตัวตนบุคคล)</p>
+  </div>
+ </div>
+</section>
+
+<!-- 9 -->
+<section class="slide" data-title="Mission 02: Gesture Controller" data-note="สำหรับผู้สอน: ตรวจสอบก่อนว่า Floaino รุ่นและชุดคำสั่งที่ใช้รองรับ Gesture Classification หรือไม่ หากมีเฉพาะ Hand Landmarks นักเรียนต้องสร้างเงื่อนไขจำแนกท่าทางจากตำแหน่งนิ้วเอง">
+ <header><div class="kicker">MISSION 02 · HAND DETECTION · Control devices with your hands!</div><h2>SMART GESTURE <em>CONTROLLER</em></h2></header>
+ <div class="mission">
+  <div>
+   <div class="view scan"><svg id="hand" viewBox="0 0 240 220" width="260"></svg></div>
+   <div class="row" id="c9"><button class="btn" data-g="open">กางมือ</button><button class="btn" data-g="fist">กำมือ</button><button class="btn" data-g="thumb">ยกนิ้วโป้ง</button><button class="btn sel" data-g="none">เอามือออก</button></div>
+   <div class="devices" id="d9" data-dev="led rgb servo spk"></div>
+  </div>
+  <div>
+   <p><b>สถานการณ์:</b> ควบคุมอุปกรณ์โดยไม่ต้องสัมผัสสวิตช์ เพียงเปลี่ยนท่าทางมือ กล้องจะตรวจจับและส่งข้อมูลให้โปรแกรม</p>
+   <p><b>ภารกิจ:</b> แยกท่าทางมืออย่างน้อย 3 แบบ และให้แต่ละท่าควบคุมอุปกรณ์ต่างกัน</p>
+   <table id="t9"><tr><td>Open Palm (กางมือ)</td><td>LED ติด + <span class="sw" style="--c:var(--green)"></span>RGB สีเขียว</td></tr><tr><td>Fist (กำมือ)</td><td>LED ดับ + <span class="sw" style="--c:var(--red)"></span>RGB สีแดง</td></tr><tr><td>Thumbs Up (ยกนิ้วโป้ง)</td><td>Servo หมุน 90° + เสียงตอบรับ</td></tr></table>
+   <div class="card"><b>คำถามชวนคิด</b><ul><li>AI แยกแยะท่าทางมือได้จากอะไร?</li><li>ถ้าจับมือได้แต่ยังจำแนกท่าไม่ได้ ควรทำอย่างไร?</li><li>ถ้าทำท่าค้างไว้ อุปกรณ์จะทำงานซ้ำหรือไม่?</li></ul></div>
+   <p class="note">ต้องสาธิต: การเปลี่ยนท่าทางมือและการตอบสนองของอุปกรณ์แต่ละประเภท</p>
+  </div>
+ </div>
+</section>
+
+<!-- 10 -->
+<section class="slide" data-title="Mission 03: Body Language" data-note="กำหนดให้ตรงกันทั้งชั้น: ค่ามุมในภารกิจนี้คือมุมข้อศอก (ระหว่างต้นแขนกับปลายแขน) แขนเหยียดตรง = 180° ไม่ใช่มุมระหว่างต้นแขนกับแนวอ้างอิง">
+ <header><div class="kicker">MISSION 03 · POSE DETECTION · Let AI understand your movements!</div><h2>SMART BODY LANGUAGE <em>ASSISTANT</em></h2></header>
+ <div class="mission">
+  <div>
+   <div class="view"><svg id="arm" viewBox="0 0 420 240" width="440">
+    <path id="armPath" class="sk" style="stroke-width:12"/><path id="arc" fill="none" stroke="#ffb060" stroke-width="4"/>
+    <g class="dot"><circle id="sh" cx="90" cy="120" r="11"/><circle id="el" cx="220" cy="120" r="11"/><circle id="wr" r="11"/></g>
+    <text x="55" y="100" font-size="16">Shoulder</text><text x="195" y="150" font-size="16">Elbow</text><text id="wl" font-size="16">Wrist</text><text id="deg" x="20" y="40" font-size="30" style="color:#ffb060"></text></svg></div>
+   <label><b>ลากเพื่อเปลี่ยนมุมข้อศอก</b><input type="range" id="ang" min="10" max="180" value="160"></label>
+   <div class="devices" id="d10" data-dev="rgb vib spk servo"></div>
+  </div>
+  <div>
+   <p><b>สถานการณ์:</b> ผู้ช่วยฝึกท่าออกกำลังกาย กล้องตรวจจับข้อต่อ วิเคราะห์มุมแขน แล้วแจ้งว่าทำท่าอยู่ระดับใด</p>
+   <p><b>ภารกิจ:</b> คำนวณมุมข้อศอกจาก Shoulder, Elbow, Wrist แล้วนำค่าไปควบคุมอุปกรณ์</p>
+   <table id="t10"><tr><td>มุม &lt; 45°</td><td><span class="sw" style="--c:var(--red)"></span>RGB สีแดง + Vibration Motor</td></tr><tr><td>45° ถึง 135°</td><td><span class="sw" style="--c:var(--yellow)"></span>RGB สีเหลือง</td></tr><tr><td>มุม &gt; 135°</td><td><span class="sw" style="--c:var(--green)"></span>RGB สีเขียว + เสียงชื่นชม</td></tr></table>
+   <div class="card"><b>คำถามชวนคิด</b><ul><li>คำนวณมุมแขนต้องใช้ Landmark กี่จุด?</li><li>ถ้าเปลี่ยนไปใช้แขนอีกข้าง ต้องเปลี่ยนข้อมูลจุดใด?</li><li>ถ้ามุมเปลี่ยนตลอดเวลา จะไม่ให้อุปกรณ์ทำงานถี่เกินไปได้อย่างไร?</li></ul></div>
+   <p class="note">ต้องสาธิต: ตรวจจับ Landmark · คำนวณมุม · ควบคุมอุปกรณ์ตามมุม<br>เสริมได้: ให้ Servo หมุนตามค่ามุม โดยกำหนดช่วงค่าให้เหมาะสม</p>
+  </div>
+ </div>
+</section>
+
+<!-- 11 -->
+<section class="slide" data-title="เลือกภารกิจ">
+ <header><div class="kicker">CHOOSE YOUR CHALLENGE</div><h2>เลือก<em>ภารกิจของคุณ</em> <span style="font-size:22px;color:var(--mid)">เพียง 1 สถานการณ์</span></h2></header>
+ <div class="grid c3 fill stagger" data-a id="choose">
+  <button class="card" data-m="Mission 01 · Smart Welcome System"><div class="num">01</div><p class="tag">FACE</p><h3 style="margin:14px 0">Smart Welcome System</h3><p>ระบบต้อนรับที่ตอบสนองตามจำนวนใบหน้า</p><p style="margin-top:14px"><b>ข้อมูลจาก AI:</b> จำนวนใบหน้า</p></button>
+  <button class="card" data-m="Mission 02 · Smart Gesture Controller"><div class="num">02</div><p class="tag">HAND</p><h3 style="margin:14px 0">Smart Gesture Controller</h3><p>ควบคุมอุปกรณ์ด้วยท่ามือโดยไม่แตะสวิตช์</p><p style="margin-top:14px"><b>ข้อมูลจาก AI:</b> ท่าทางมือ / จุดบนมือ</p></button>
+  <button class="card" data-m="Mission 03 · Smart Body Language Assistant"><div class="num">03</div><p class="tag">POSE</p><h3 style="margin:14px 0">Smart Body Language Assistant</h3><p>ผู้ช่วยฝึกท่าทางที่ตอบสนองตามมุมแขน</p><p style="margin-top:14px"><b>ข้อมูลจาก AI:</b> พิกัดข้อต่อ / มุมข้อศอก</p></button>
+ </div>
+ <p class="card dark" id="chosen">เลือกจากความเข้าใจ ความสนใจ และความสามารถในการออกแบบของตนเอง</p>
+ <p class="note">ทุกภารกิจคะแนนเต็มเท่ากัน · ต้องใช้ข้อมูลจาก AI จริง · ออกแบบเพิ่มจากโจทย์ได้ แต่ต้องทำครบข้อกำหนดขั้นต่ำ</p>
+</section>
+
+<!-- 12 -->
+<section class="slide" data-title="ข้อกำหนดของผลงาน">
+ <header><div class="kicker">YOUR MISSION CHECKLIST</div><h2>ข้อกำหนด<em>ของผลงาน</em></h2></header>
+ <div class="grid c2 stagger" data-a id="checks">
+  <button class="card check"><b class="mk"></b><span><h3>1. AI Analysis</h3>ใช้คำสั่ง AI ใน Floaino วิเคราะห์ข้อมูลจากกล้องได้จริง</span></button>
+  <button class="card check"><b class="mk"></b><span><h3>2. Electronic Circuit</h3>ออกแบบและต่อวงจรให้ควบคุมอุปกรณ์ได้จริง</span></button>
+  <button class="card check"><b class="mk"></b><span><h3>3. Conditional Logic</h3>ใช้ข้อมูลจาก AI สร้างเงื่อนไขอย่างน้อย <em>3 กรณี</em> (ไม่ใช่แค่มี If 3 บล็อก)</span></button>
+  <button class="card check"><b class="mk"></b><span><h3>4. Device Control</h3>ควบคุมอุปกรณ์อย่างน้อย <em>2 ประเภท</em> ที่ทำงานต่างกัน เช่น RGB LED กับ Servo</span></button>
+  <button class="card check"><b class="mk"></b><span><h3>5. System Testing</h3>ทดสอบอย่างน้อย <em>3 กรณี</em>: ตรงเงื่อนไข / ไม่ตรงเงื่อนไข / AI ตรวจไม่พบข้อมูล</span></button>
+  <button class="card check"><b class="mk"></b><span><h3>6. System Explanation</h3>อธิบายได้ว่าข้อมูลจาก AI ถูกนำไปควบคุมวงจรอย่างไร</span></button>
+ </div>
+ <div class="bar"><i id="checkBar"></i></div>
+ <p class="note" id="checkMsg">กดติ๊กเมื่อทำเสร็จแต่ละข้อ</p>
+</section>
+
+<!-- 13 -->
+<section class="slide" data-title="วางแผนก่อนลงมือ">
+ <header><div class="kicker">THINK • DESIGN • BUILD</div><h2>วางแผน<em>ก่อนลงมือสร้าง</em></h2></header>
+ <div class="grid c2 stagger" data-a id="plan">
+  <label class="card"><h3>1. AI INPUT</h3>จะให้ AI วิเคราะห์ข้อมูลอะไร?<textarea data-k="AI INPUT" placeholder="เช่น จำนวนใบหน้า / ท่าทางมือ / ค่ามุมแขน"></textarea></label>
+  <label class="card"><h3>2. CONDITION (อย่างน้อย 3 เงื่อนไข)</h3>จะเปรียบเทียบข้อมูลอย่างไร?<textarea data-k="CONDITION" placeholder="เช่น เท่ากับ 1 / พบ Open Palm / มุมมากกว่า 135 องศา"></textarea></label>
+  <label class="card"><h3>3. OUTPUT DEVICE</h3>ต้องใช้อุปกรณ์อะไรบ้าง?<textarea data-k="OUTPUT DEVICE" placeholder="เช่น RGB LED + Servo Motor"></textarea></label>
+  <label class="card"><h3>4. EXPECTED RESULT</h3>เมื่อระบบทำงานแล้วควรเกิดอะไร?<textarea data-k="EXPECTED RESULT" placeholder="เช่น พบใบหน้า 1 คน ไฟเขียวและ Servo หมุน"></textarea></label>
+ </div>
+ <div class="row"><button class="btn primary" id="save">ดาวน์โหลดแผน (.txt)</button><button class="btn" id="clear">ล้างข้อความ</button><span id="saveMsg">ข้อความถูกเก็บไว้ในเบราว์เซอร์ของเครื่องนี้เท่านั้น</span></div>
+</section>
+
+<!-- 14 -->
+<section class="slide" data-title="ทดสอบระบบ">
+ <header><div class="kicker">TEST YOUR SYSTEM!</div><h2>ทำได้ครั้งเดียว <em>ยังไม่ถือว่าสมบูรณ์</em></h2></header>
+ <div class="grid c3 fill stagger" data-a>
+  <button class="card" data-reveal><div class="num">TEST 01</div><h3>NORMAL CASE</h3><p>ระบบทำงานเมื่อได้รับข้อมูลตามเงื่อนไข</p><p class="answer">ตัวอย่าง: กางมือแล้ว LED ติด</p></button>
+  <button class="card" data-reveal><div class="num">TEST 02</div><h3>ALTERNATIVE CASE</h3><p>ระบบทำอย่างไรเมื่อได้รับข้อมูลอีกแบบ</p><p class="answer">ตัวอย่าง: กำมือแล้ว LED ดับ</p></button>
+  <button class="card" data-reveal><div class="num">TEST 03</div><h3>NO DETECTION</h3><p>ระบบจัดการอย่างไรเมื่อ AI ตรวจไม่พบข้อมูล</p><p class="answer">ตัวอย่าง: เอามือออกจากกล้อง ระบบไม่ควรใช้ท่าทางเดิมสั่งงานต่อ</p></button>
+ </div>
+ <button class="card dark" data-reveal style="font-size:24px"><b>คำถามชวนคิด:</b> ถ้าระบบทำงานถูกเพียง 1 จาก 3 ครั้ง ถือว่าผลงานสมบูรณ์หรือไม่?<span class="answer" style="color:#ffb060">ยังไม่สมบูรณ์ ต้องตรวจหาสาเหตุและปรับปรุงระบบ</span></button>
+ <p class="note">กดที่การ์ดเพื่อดูตัวอย่างและเฉลย</p>
+</section>
+
+<!-- 15 -->
+<section class="slide" data-title="เกณฑ์การประเมิน">
+ <header><div class="kicker">HOW WILL YOU BE ASSESSED?</div><h2>เกณฑ์การประเมิน <em>30 คะแนน</em></h2></header>
+ <div class="card grid" style="gap:10px">
+  <div class="score"><span><b>AI Integration</b><small>ใช้ AI วิเคราะห์ข้อมูลได้จริงและนำผลมาใช้งาน</small></span><div class="bar"><i style="--w:75%"></i></div><b>6 คะแนน</b></div>
+  <div class="score"><span><b>Circuit Design</b><small>ออกแบบวงจรและต่ออุปกรณ์ได้ถูกต้อง</small></span><div class="bar"><i style="--w:75%"></i></div><b>6 คะแนน</b></div>
+  <div class="score"><span><b>Programming &amp; Logic</b><small>สร้างเงื่อนไขและลำดับการทำงานได้ถูกต้อง</small></span><div class="bar"><i style="--w:100%"></i></div><b>8 คะแนน</b></div>
+  <div class="score"><span><b>System Testing</b><small>ทดสอบระบบและแก้ไขข้อผิดพลาดได้</small></span><div class="bar"><i style="--w:62.5%"></i></div><b>5 คะแนน</b></div>
+  <div class="score"><span><b>Explanation</b><small>อธิบายเหตุผลและหลักการทำงานได้</small></span><div class="bar"><i style="--w:62.5%"></i></div><b>5 คะแนน</b></div>
+ </div>
+ <div class="grid c4" style="font-size:17px;gap:12px"><div class="card"><b>4 ดีเยี่ยม</b><br>ครบถ้วน ถูกต้อง อธิบายเหตุผลชัดเจน</div><div class="card"><b>3 ดี</b><br>ได้ตามข้อกำหนดหลัก ผิดพลาดเล็กน้อย</div><div class="card"><b>2 พอใช้</b><br>ได้บางส่วน ยังผิดในเงื่อนไขหรือวงจร</div><div class="card"><b>1 ปรับปรุง</b><br>ยังไม่ได้ตามเป้า หรืออธิบายหลักการไม่ได้</div></div>
+ <p class="note">เราไม่ได้ประเมินเพียงว่าอุปกรณ์ทำงานได้หรือไม่ แต่ประเมินว่านักเรียนเข้าใจและออกแบบระบบนั้นได้อย่างไร</p>
+</section>
+
+<!-- 16 -->
+<section class="slide" id="ready" data-title="Ready, Set, Build!">
+ <header style="text-align:center"><div class="kicker">READY, SET, BUILD!</div><h1 style="font-size:58px">YOUR IDEA. YOUR AI.<br><em>YOUR CREATION.</em></h1><h3>ถึงเวลาสร้างระบบอัจฉริยะของคุณเอง!</h3></header>
+ <div class="grid c5 stagger" data-a style="text-align:center"><div class="card"><div class="num">1</div><b>Choose Your Mission</b></div><div class="card"><div class="num">2</div><b>Analyze with AI</b></div><div class="card"><div class="num">3</div><b>Design Your Circuit</b></div><div class="card"><div class="num">4</div><b>Build Your Logic</b></div><div class="card"><div class="num">5</div><b>Test Your Creation</b></div></div>
+ <div class="card row" style="justify-content:center"><b>จับเวลาสอบ</b><input id="mins" type="number" min="1" max="240" value="60" aria-label="จำนวนนาที" style="width:80px;border:2px solid var(--line);border-radius:8px;text-align:center"><span>นาที</span><b class="big" id="clock">60:00</b><button class="btn primary" id="go">เริ่ม</button><button class="btn" id="reset">รีเซ็ต</button></div>
+ <p class="card dark" style="text-align:center">AI จะวิเคราะห์ข้อมูลได้ดีแค่ไหน ขึ้นอยู่กับว่าเราจะนำข้อมูลเหล่านั้นมาออกแบบให้เกิดประโยชน์ได้อย่างไร</p>
+</section>
+
+<!-- A -->
+<section class="slide" data-title="เสริม A: AI Data Reference">
+ <header><div class="kicker">สไลด์เสริม A · UNDERSTAND YOUR AI DATA</div><h2>AI Data <em>Reference</em></h2></header>
+ <div class="grid c3 stagger" data-a>
+  <div class="card"><p class="tag">FACE</p><ul style="margin-top:12px"><li><b>Face Count</b><br>จำนวนใบหน้าที่ตรวจพบ</li><li><b>Face Detection Status</b><br>สถานะการตรวจพบ</li><li><b>Face Position</b><br>ตำแหน่งใบหน้า</li></ul></div>
+  <div class="card"><p class="tag">HAND</p><ul style="margin-top:12px"><li><b>Hand Landmarks</b><br>ตำแหน่งจุดสำคัญของนิ้วมือ</li><li><b>Gesture Label</b><br>ป้ายกำกับท่าทาง (หากระบบรองรับ)</li><li><b>Hand Detection Status</b><br>สถานะการตรวจพบมือ</li></ul></div>
+  <div class="card"><p class="tag">POSE</p><ul style="margin-top:12px"><li><b>Body Landmarks</b><br>ตำแหน่งข้อต่อต่าง ๆ</li><li><b>Joint Angle</b><br>ค่ามุมที่คำนวณจากพิกัด</li><li><b>Pose Detection Status</b><br>สถานะการตรวจจับท่าทาง</li></ul></div>
+ </div>
+ <p class="note">ชื่อบล็อกและรูปแบบข้อมูลจริงอาจต่างกันตามรุ่นของ Floaino ให้ดูจากหน้าจอที่ใช้งาน</p>
+ <img class="shot" src="assets/floaino.png" alt="หน้าจอบล็อก AI ใน Floaino" onerror="this.remove()">
+</section>
+
+<!-- B -->
+<section class="slide" data-title="เสริม B: ความปลอดภัยวงจร">
+ <header><div class="kicker">สไลด์เสริม B · CIRCUIT SAFETY</div><h2>BUILD IT <em>SAFELY!</em></h2></header>
+ <div class="grid c2 stagger" data-a>
+  <button class="card check"><b class="mk"></b><span>ตรวจขั้วไฟ VCC, GND และ Signal ก่อนจ่ายไฟ</span></button>
+  <button class="card check"><b class="mk"></b><span>ตรวจสาย GPIO ให้ตรงกับโปรแกรม</span></button>
+  <button class="card check"><b class="mk"></b><span>Servo ใช้แหล่งจ่ายไฟที่เหมาะสม ไม่ดึงกระแสจาก GPIO</span></button>
+  <button class="card check"><b class="mk"></b><span>Vibration Motor ต้องใช้วงจรขับที่เหมาะสม</span></button>
+  <button class="card check"><b class="mk"></b><span>ตรวจการใช้ตัวต้านทานกับ LED</span></button>
+  <button class="card check"><b class="mk"></b><span>ปิดแหล่งจ่ายไฟก่อนแก้ไขวงจร</span></button>
+  <button class="card check"><b class="mk"></b><span>ตรวจแรงดันและกระแสให้เหมาะกับอุปกรณ์</span></button>
+ </div>
+ <p class="note">กดติ๊กให้ครบก่อนจ่ายไฟ ถ้าไม่แน่ใจ ให้เรียกครูตรวจก่อน</p>
+</section>
+
+<!-- C -->
+<section class="slide" data-title="เสริม C: แก้ปัญหา">
+ <header><div class="kicker">สไลด์เสริม C · TROUBLESHOOTING</div><h2>WHEN SOMETHING <em>GOES WRONG…</em></h2></header>
+ <div class="grid c2 stagger" data-a style="align-items:start">
+  <details><summary>1. AI ไม่ตรวจจับ</summary>ตรวจกล้อง แสงสว่าง ระยะห่าง และตำแหน่งวัตถุ</details>
+  <details><summary>2. AI ตรวจจับแต่ไม่ตอบสนอง</summary>ตรวจการเชื่อมข้อมูล AI กับเงื่อนไขในโปรแกรม</details>
+  <details><summary>3. LED ไม่ติด</summary>ตรวจ GPIO, GND, ขั้ว LED และตัวต้านทาน</details>
+  <details><summary>4. Servo ไม่หมุน</summary>ตรวจแหล่งจ่ายไฟ สาย Signal และการควบคุมมุม</details>
+  <details><summary>5. อุปกรณ์ทำงานซ้ำ</summary>ตรวจ Loop การหน่วงเวลา และการจัดการสถานะ</details>
+  <details><summary>6. ระบบทำงานผิดเงื่อนไข</summary>ตรวจการเปรียบเทียบข้อมูล ลำดับ If-Else และชนิดข้อมูล</details>
+ </div>
+ <p class="note">เลือกอาการที่พบ แล้วตรวจตามทีละข้อ</p>
+</section>
+
+<nav id="nav" aria-label="ควบคุมสไลด์">
+ <button class="btn" data-go="prev" aria-label="ก่อนหน้า">←</button><span id="count"></span><button class="btn" data-go="next" aria-label="ถัดไป">→</button>
+ <div class="bar"><i id="prog"></i></div>
+ <button class="btn" id="bMenu">สารบัญ</button><button class="btn" id="bNote">โน้ตครู</button><button class="btn opt" id="bSound">เสียง: เปิด</button><button class="btn opt" id="bFull">เต็มจอ</button>
+</nav>
+<div class="panel" id="overview"><h3>สารบัญ</h3><div class="grid"></div><p style="margin-top:14px">คีย์ลัด: ← → เปลี่ยนหน้า · G สารบัญ · N โน้ตครู · F เต็มจอ · Esc ปิด</p></div>
+<aside class="panel" id="notes"></aside>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
